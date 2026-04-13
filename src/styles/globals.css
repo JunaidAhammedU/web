@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+    color-scheme: light dark;
+}
+
+html {
+    scroll-behavior: auto;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+    text-wrap: pretty;
+}
