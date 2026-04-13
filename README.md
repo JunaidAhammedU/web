@@ -1,4 +1,4 @@
-# Animated Portfolio Starter
+# Animated Three JS Starter
 
 Production-ready starter foundation for an advanced portfolio with clean architecture, scalable modules, and animation infrastructure.
 
